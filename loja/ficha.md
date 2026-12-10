@@ -8,7 +8,7 @@
 - Tags: abas, organizar, ordenar, domínio
 - Licença: Mozilla Public License 2.0
 - Site: https://github.com/carcaralivre/alfabeto · Suporte: (seu e-mail)
-- Ícone: `icone-128.png`
+- Ícone: `icons/alfabeto.png` (o mesmo ícone da extensão instalada)
 - Capturas: 1) barra de abas bagunçada → 2) depois do clique (você tira)
 
 ## Descrição
