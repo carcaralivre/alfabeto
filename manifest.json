@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Alfabeto",
-  "version": "1.4",
+  "version": "2.0",
   "description": "Ordena as abas da janela atual por domínio, de A a Z.",
   "browser_specific_settings": {
     "gecko": {
@@ -20,5 +20,5 @@
       { "light": "icons/toolbar-light.svg", "dark": "icons/toolbar-dark.svg", "size": 32 }
     ]
   },
-  "icons": { "48": "icons/alfabeto.svg", "96": "icons/alfabeto.svg" }
+  "icons": { "128": "icons/alfabeto.png" }
 }
