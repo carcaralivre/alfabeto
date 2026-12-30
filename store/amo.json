@@ -1,0 +1,21 @@
+{
+  "name": {
+    "en-US": "Alfabeto"
+  },
+  "default_locale": "en-US",
+  "summary": {
+    "en-US": "Sort the current window’s tabs by domain, from A to Z. One click on the toolbar button puts tabs from the same site together, rarest sites first. Pinned tabs and tab groups stay in place."
+  },
+  "description": {
+    "en-US": "Sort the current window’s tabs by domain, from A to Z.\n\nFeatures\n- Domains: tabs are put together by domain, without “www.” (www.google.com and google.com go together; mail.google.com doesn’t).\n- Order: domains with fewer tabs come first, then A to Z. Within a domain, tabs are sorted by title.\n- Containers: tabs that are still tied follow the order of your containers in Firefox’s settings, with the ones outside any container first.\n- Other pages (about:, file:, moz-extension:…) go to the start.\n- Pinned tabs don’t move.\n- Tab groups are sorted on the inside and stay where they are. Loose tabs between groups are sorted among themselves.\n\nUsage\n- Click the toolbar button, or press ⌘⇧. (Ctrl+Shift+. on Windows and Linux), to sort the window’s tabs.\n- To change the shortcut, go to about:addons → gear menu → Manage Extension Shortcuts.\n\nPrivacy\nNo data leaves the browser."
+  },
+  "categories": [
+    "tabs"
+  ],
+  "homepage": {
+    "en-US": "https://github.com/carcaralivre/alfabeto"
+  },
+  "version": {
+    "license": "MPL-2.0"
+  }
+}
