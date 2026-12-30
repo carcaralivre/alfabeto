@@ -1,28 +1,38 @@
 # Alfabeto
 
-Extensão para Firefox que ordena as abas da janela atual por domínio, de A a Z.
+Sort the current window’s tabs by domain, from A to Z. An extension for Firefox.
 
-- Agrupa as abas pelo domínio sem "www." (www.google.com e google.com ficam juntos; mail.google.com fica à parte).
-- Os domínios com menos abas vêm primeiro; em caso de empate, ordem alfabética do domínio. Dentro do mesmo domínio, ordena pelo título.
-- Páginas sem domínio web (about:, file:, moz-extension:…) vão para o início.
-- Abas fixadas não são mexidas.
-- Cada grupo de abas é ordenado por dentro, sem sair do lugar (a contagem de abas por domínio é feita dentro do grupo); abas soltas entre grupos são ordenadas entre si.
+## Features
 
-## Uso
+- **Domains**: tabs are put together by domain, without “www.” (www.google.com and google.com go together; mail.google.com doesn’t).
+- **Order**: domains with fewer tabs come first, then A to Z. Within a domain, tabs are sorted by title.
+- **Containers**: tabs that are still tied follow the order of your containers in Firefox’s settings, with the ones outside any container first.
+- **Other pages** (`about:`, `file:`, `moz-extension:`…) go to the start.
+- **Pinned tabs** don’t move.
+- **Tab groups** are sorted on the inside and stay where they are. Loose tabs between groups are sorted among themselves.
 
-**Clique** no ícone da barra para ordenar as abas da janela.
+## Usage
 
-## Desenvolvimento
+- **Click** the toolbar button, or press **⌘⇧.** (Ctrl+Shift+. on Windows and Linux), to sort the window’s tabs.
+- To change the shortcut, go to `about:addons` → gear menu → **Manage Extension Shortcuts**.
+
+## Privacy
+
+No data leaves the browser.
+
+## Development
 
 ```sh
-npx web-ext lint    # valida
-npx web-ext build   # gera o .zip em web-ext-artifacts/
-npx web-ext sign --channel=unlisted --api-key=… --api-secret=…   # assina e gera o .xpi
-npx web-ext sign --channel=listed --api-key=… --api-secret=…     # submete à revisão da loja (addons.mozilla.org)
+npm ci --ignore-scripts   # install web-ext, in its locked version
+npm test                  # run the tests
+npm run lint              # validate the extension
+npm run build             # build the .zip in web-ext-artifacts/
 ```
 
-Toda alteração precisa de um novo `version` no `manifest.json` antes de assinar.
+## Publishing
 
-## Licença
+Raise `version` in `manifest.json` in the pull request. When it reaches `main`, GitHub Actions runs the checks and publishes the new version, with the listing in `store/amo.json`, on addons.mozilla.org.
+
+## License
 
 [MPL 2.0](LICENSE)

@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
   "name": "Alfabeto",
-  "version": "2.0",
-  "description": "Ordena as abas da janela atual por domínio, de A a Z.",
+  "version": "2.1",
+  "description": "Sort the current window’s tabs by domain, from A to Z.",
   "browser_specific_settings": {
     "gecko": {
       "id": "alfabeto@local",
@@ -10,8 +10,8 @@
       "data_collection_permissions": { "required": ["none"] }
     }
   },
-  "permissions": ["tabs"],
-  "background": { "scripts": ["icon.js", "background.js"] },
+  "permissions": ["tabs", "contextualIdentities"],
+  "background": { "scripts": ["icon.js", "background.js"], "type": "module" },
   "action": {
     "default_title": "Alfabeto",
     "default_icon": "icons/toolbar-dark.svg",
@@ -19,6 +19,12 @@
       { "light": "icons/toolbar-light.svg", "dark": "icons/toolbar-dark.svg", "size": 16 },
       { "light": "icons/toolbar-light.svg", "dark": "icons/toolbar-dark.svg", "size": 32 }
     ]
+  },
+  "commands": {
+    "_execute_action": {
+      "suggested_key": { "default": "Ctrl+Shift+Period", "mac": "Command+Shift+Period" },
+      "description": "Sort tabs"
+    }
   },
   "icons": { "128": "icons/alfabeto.png" }
 }
